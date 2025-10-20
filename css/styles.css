@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: rgb(230, 230, 230);
+    min-height: 100dvh;
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
+}
+
+nav, header, footer {
+    padding: 16px;
+    text-align: center;
+}
+
+nav, footer {
+    background: black;
+    color: #fff;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #fff;
+}
+
+header {
+    background: #008f39;
+    padding: 50px;
+}
+
+main {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  justify-content: center; /* centra horizontalmente los 3 */
+  align-items: flex-start; /* 🔹 evita que se estiren verticalmente */
+}
+
+article {
+  background: rgb(181, 181, 181);
+  text-align: center;
+  padding: 16px 24px;
+  border-radius: 6px;
+  width: fit-content; /* se ajusta al texto */
+  height: auto;       /* 🔹 se adapta al contenido */
+  flex: none;         /* 🔹 no se estira con flex */
+}
+
