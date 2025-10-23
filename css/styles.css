@@ -35,26 +35,99 @@ nav, footer {
     color: #fff;
 }
 
+.menu a:hover {
+    color: #d09aff;
+}
+
 header {
-    background: #008f39;
+    background: #d09aff;
     padding: 50px;
 }
 
-main {
-  display: flex;
-  gap: 16px;
-  padding: 16px;
-  justify-content: center; /* centra horizontalmente los 3 */
-  align-items: flex-start; /* 🔹 evita que se estiren verticalmente */
+article{
+    background: rgb(221, 221, 221);
+    text-align: center;
+    padding: 16px 24px;
+    border-radius: 6px;
+    height: auto;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
 
-article {
-  background: rgb(181, 181, 181);
-  text-align: center;
-  padding: 16px 24px;
-  border-radius: 6px;
-  width: fit-content; /* se ajusta al texto */
-  height: auto;       /* 🔹 se adapta al contenido */
-  flex: none;         /* 🔹 no se estira con flex */
+.inicio {
+    display: grid;                      
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
 }
 
+.servicios {
+    display: grid;                      
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.portafolio {
+    display: grid;
+    grid-template-rows: repeat(3, auto);
+    justify-items: center;
+    align-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.porta {
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nosotros {
+    display: grid;                      
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.formulario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.preguntas {
+    background: transparent;
+    padding: 0;
+    width: 100%;
+    max-width: 300px;
+    text-align: left;
+    border: none;
+    box-shadow: none;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #b4b2b2;
+    width: 100%;
+    font-family: inherit;
+}
+
+button {
+    background: #c1c1c1;
+    color: #000000;
+    border: 1px solid #b4b2b2;
+    padding: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #a9a9a9;
+}

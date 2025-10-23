@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contacto</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <nav>
-        <ul>
+        <ul class="menu">
             <li><a href="index.html">Inico</a></li>
             <li><a href="servicios.html">Servicios</a></li>
             <li><a href="portafolio.html">Portafolio</a></li>
@@ -16,12 +17,29 @@
         </ul>
     </nav>
 
+    <header>
+        <h1>Contacto</h1>
+        <p>¿Tienes una idea o proyecto? Escríbenos para ayudarte.</p>
+    </header>
+
     <main>
-        <form action=""></form>
+        <section class="formulario">
+            <article class="preguntas">
+                <form>
+                    <input type="text" placeholder="Nombre" required>
+                    
+                    <input type="email" placeholder="Correo" required>
+
+                    <textarea rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+
+                    <button type="submit">Enviar</button>
+                </form>
+            </article>
+        </section>
     </main>
 
     <footer>
-        <p>Agencia Web</p>
+        <p>© 2025 CodeWave</p>
     </footer>
 </body>
 </html>
